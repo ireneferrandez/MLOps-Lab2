@@ -1,4 +1,4 @@
-﻿[![CI](https://github.com/ireneferrandez/MLOps-Lab2/actions/workflows/ci.yml/badge.svg)](https://github.com/ireneferrandez/MLOps-Lab2/actions/workflows/ci.yml)
+﻿[![CI](https://github.com/ireneferrandez/MLOps-Lab2/actions/workflows/CI.yml/badge.svg)](https://github.com/ireneferrandez/MLOps-Lab2/actions/workflows/CI.yml)
 
 # MLOps-Lab2
 
