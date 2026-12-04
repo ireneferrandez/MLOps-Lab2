@@ -1,3 +1,5 @@
+﻿[![CI](https://github.com/ireneferrandez/MLOps-Lab2/actions/workflows/CI.yml/badge.svg)](https://github.com/ireneferrandez/MLOps-Lab2/actions/workflows/CI.yml)
+
 # MLOps-Lab1
 
 First stage of an image classification project (MLOps subject). In this lab
