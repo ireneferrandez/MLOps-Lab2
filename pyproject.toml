@@ -1,0 +1,36 @@
+[project]
+name = "mlops-lab1"
+version = "0.1.0"
+description = "MLOps Lab 1"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click",
+    "fastapi<0.164",
+    "jinja2",
+    "opentelemetry-api<1.46",
+    "opentelemetry-sdk<1.46",
+    "pillow",
+    "python-multipart",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "black",
+    "httpx",
+    "pylint",
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.pylint.messages_control]
+disable = [
+    "missing-module-docstring",
+    "missing-function-docstring",
+    "redefined-outer-name",
+]
